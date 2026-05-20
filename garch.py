@@ -21,3 +21,4 @@ plt.plot(data['log_return']**2)
 plt.show()
 #data_test = pd.read_csv('USD_clean_data.csv')
 #print(data_test.head())
+
